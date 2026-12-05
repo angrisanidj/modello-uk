@@ -1,7 +1,7 @@
 {
   "version": "uk-v0928-mrp-geography-stack",
   "status": "ok",
-  "generated_at": "2026-12-04T05:59:47.594907+00:00",
+  "generated_at": "2026-12-05T11:48:24.064758+00:00",
   "diagnostic_only": false,
   "shadow_only": true,
   "live_candidate": true,
@@ -5205,98 +5205,98 @@
     "provider_toplines_used": false,
     "provider_reliability_training_election": "2024",
     "provider_stack_leave_region_out_validation_passed": true,
-    "yougov_anchor_age_years": 2.4202600958247777,
-    "mic26_age_years": 0.4681724845995893,
+    "yougov_anchor_age_years": 2.42299794661191,
+    "mic26_age_years": 0.47091033538672145,
     "current_provider_weights_by_party": {
-      "lab": 0.5079546981103296,
-      "con": 0.5009094643138136,
-      "ref": 0.8130512492073098,
-      "ld": 0.4541032936407724,
-      "green": 0.6529589526825208,
-      "snp": 0.2850257367537989,
-      "pc": 0.71690147720733,
-      "other": 0.7439842274428129
+      "lab": 0.5079485253810877,
+      "con": 0.5009089669856353,
+      "ref": 0.8124938018412109,
+      "ld": 0.4541307597947089,
+      "green": 0.6527694446065091,
+      "snp": 0.28507215404506986,
+      "pc": 0.7167117914801039,
+      "other": 0.7437660767812926
     },
     "components_by_party": {
       "lab": {
         "anchor_measurement_variance": 0.03379214606942445,
         "current_measurement_variance": 0.08733018210308745,
         "drift_variance_per_year": 0.029098168183670732,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 0.10421728138596087,
-        "current_total_variance": 0.10095314379893329,
-        "current_provider_weight": 0.5079546981103296
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 0.10429694782862664,
+        "current_total_variance": 0.10103281024159906,
+        "current_provider_weight": 0.5079485253810877
       },
       "con": {
         "anchor_measurement_variance": 0.03717140056740165,
         "current_measurement_variance": 0.06489617968865045,
         "drift_variance_per_year": 0.01433632052189644,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 0.07186902504750145,
-        "current_total_variance": 0.07160805048740279,
-        "current_provider_weight": 0.5009094643138136
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 0.07190827575392691,
+        "current_total_variance": 0.07164730119382824,
+        "current_provider_weight": 0.5009089669856353
       },
       "ref": {
         "anchor_measurement_variance": 0.058100139084117854,
         "current_measurement_variance": 0.08137150636704009,
         "drift_variance_per_year": 0.769983922511564,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 1.921661501165494,
-        "current_total_variance": 0.44185679247101667,
-        "current_provider_weight": 0.8130512492073098
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 1.9237696022538213,
+        "current_total_variance": 0.44396489355934404,
+        "current_provider_weight": 0.8124938018412109
       },
       "ld": {
         "anchor_measurement_variance": 0.12733571691733833,
         "current_measurement_variance": 0.332527227939262,
         "drift_variance_per_year": 0.07350584506508796,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 0.3052389805382494,
-        "current_total_variance": 0.36694064205597665,
-        "current_provider_weight": 0.4541032936407724
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 0.30544022857401965,
+        "current_total_variance": 0.3671418900917469,
+        "current_provider_weight": 0.4541307597947089
       },
       "green": {
         "anchor_measurement_variance": 0.09927844728008574,
         "current_measurement_variance": 0.2285778060492817,
         "drift_variance_per_year": 0.21488452424006013,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 0.6193548865085954,
-        "current_total_variance": 0.3291808276647513,
-        "current_provider_weight": 0.6529589526825208
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 0.6199432082724285,
+        "current_total_variance": 0.3297691494285845,
+        "current_provider_weight": 0.6527694446065091
       },
       "snp": {
         "anchor_measurement_variance": 0.012214885792703247,
         "current_measurement_variance": 0.04487973572774666,
         "drift_variance_per_year": 0.0025413871743783334,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 0.018365703758892012,
-        "current_total_variance": 0.046069543275504894,
-        "current_provider_weight": 0.2850257367537989
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 0.018372661697767793,
+        "current_total_variance": 0.04607650121438067,
+        "current_provider_weight": 0.28507215404506986
       },
       "pc": {
         "anchor_measurement_variance": 0.22478423573911993,
         "current_measurement_variance": 0.14185014819166283,
         "drift_variance_per_year": 0.10887640239325248,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 0.48829344782847023,
-        "current_total_variance": 0.19282308401437653,
-        "current_provider_weight": 0.71690147720733
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 0.48859153517246273,
+        "current_total_variance": 0.193121171358369,
+        "current_provider_weight": 0.7167117914801039
       },
       "other": {
         "anchor_measurement_variance": 1.775428079298443,
         "current_measurement_variance": 0.914644044719191,
         "drift_variance_per_year": 0.8327803657307229,
-        "anchor_age_years": 2.4202600958247777,
-        "current_age_years": 0.4681724845995893,
-        "anchor_total_variance": 3.7909731670628757,
-        "current_total_variance": 1.3045288976690983,
-        "current_provider_weight": 0.7439842274428129
+        "anchor_age_years": 2.42299794661191,
+        "current_age_years": 0.47091033538672145,
+        "anchor_total_variance": 3.7932531954426993,
+        "current_total_variance": 1.3068089260489222,
+        "current_provider_weight": 0.7437660767812926
       }
     },
     "formula": "logR=(1-w_current)*logR_anchor+w_current*logR_current; w_current=Var_anchor_total/(Var_anchor_total+Var_current_total)"
@@ -5304,71 +5304,71 @@
   "live_2026_sensitivity": {
     "selection_role": "diagnostic_only_no_2026_ground_truth",
     "precision_freshness_primary_totals": {
-      "lab": 330,
+      "lab": 326,
       "con": 151,
       "ref": 40,
       "ld": 57,
       "green": 4,
       "snp": 36,
-      "pc": 7,
+      "pc": 11,
       "other": 7
     },
     "skill_only_stack_totals": {
-      "lab": 321,
+      "lab": 316,
       "con": 145,
       "ref": 55,
       "ld": 57,
       "green": 5,
       "snp": 36,
-      "pc": 6,
+      "pc": 11,
       "other": 7
     },
     "equal_provider_stack_totals": {
-      "lab": 321,
-      "con": 146,
+      "lab": 319,
+      "con": 145,
       "ref": 53,
       "ld": 56,
       "green": 5,
       "snp": 37,
-      "pc": 7,
+      "pc": 10,
       "other": 7
     },
     "direct_mic26_totals": {
-      "lab": 319,
-      "con": 164,
-      "ref": 47,
+      "lab": 317,
+      "con": 163,
+      "ref": 48,
       "ld": 43,
       "green": 4,
       "snp": 39,
-      "pc": 9,
+      "pc": 11,
       "other": 7
     },
     "static_yougov24_totals": {
-      "lab": 317,
+      "lab": 314,
       "con": 142,
-      "ref": 65,
+      "ref": 66,
       "ld": 57,
       "green": 5,
       "snp": 33,
-      "pc": 7,
+      "pc": 9,
       "other": 6
     },
     "legacy_full_temporal_transfer_totals": {
-      "lab": 306,
+      "lab": 304,
       "con": 151,
       "ref": 77,
       "ld": 40,
       "green": 7,
       "snp": 29,
-      "pc": 11,
+      "pc": 13,
       "other": 11
     },
     "changed_winners_vs_primary": {
-      "skill_only_stack": 37,
-      "equal_provider_stack": 23,
-      "direct_mic26": 61,
-      "static_yougov24": 79,
-      "legacy_full_temporal_transfer": 135
+      "skill_only_stack": 38,
+      "equal_provider_stack": 25,
+      "direct_mic26": 60,
+      "static_yougov24": 84,
+      "legacy_full_temporal_transfer": 133
     },
     "stability_audit": {
       "scenario_names": [
@@ -5381,7 +5381,7 @@
       ],
       "pairwise": {
         "precision_freshness_primary__vs__skill_only_stack": {
-          "changed_winners": 37,
+          "changed_winners": 38,
           "transitions": {
             "lab->ref": 12,
             "con->ref": 5,
@@ -5394,36 +5394,37 @@
             "lab->snp": 2,
             "lab->green": 1,
             "con->snp": 1,
-            "pc->lab": 1
+            "pc->lab": 1,
+            "lab->pc": 1
           }
         },
         "precision_freshness_primary__vs__equal_provider_stack": {
-          "changed_winners": 23,
+          "changed_winners": 25,
           "transitions": {
             "lab->ref": 10,
             "con->ref": 5,
             "ref->lab": 2,
+            "con->lab": 2,
             "lab->snp": 2,
             "lab->green": 1,
-            "con->lab": 1,
             "ld->con": 1,
-            "snp->lab": 1
+            "snp->lab": 1,
+            "pc->lab": 1
           }
         },
         "precision_freshness_primary__vs__direct_mic26": {
-          "changed_winners": 61,
+          "changed_winners": 60,
           "transitions": {
             "ld->con": 13,
+            "con->ref": 7,
             "lab->ref": 7,
             "lab->snp": 7,
-            "con->ref": 6,
             "lab->con": 6,
             "ref->lab": 5,
             "ref->con": 3,
             "snp->lab": 3,
             "ld->ref": 2,
             "con->lab": 2,
-            "lab->pc": 2,
             "lab->other": 1,
             "con->ld": 1,
             "ld->lab": 1,
@@ -5432,30 +5433,30 @@
           }
         },
         "precision_freshness_primary__vs__static_yougov24": {
-          "changed_winners": 79,
+          "changed_winners": 84,
           "transitions": {
-            "lab->ref": 22,
+            "lab->ref": 23,
             "snp->lab": 9,
             "con->ref": 8,
             "lab->con": 7,
             "con->lab": 7,
+            "pc->lab": 5,
             "con->ld": 4,
             "lab->snp": 4,
             "ref->lab": 3,
             "ld->con": 3,
             "other->lab": 2,
             "ref->con": 2,
-            "pc->lab": 2,
+            "lab->pc": 2,
             "lab->green": 1,
             "lab->other": 1,
             "ld->snp": 1,
             "con->snp": 1,
-            "lab->pc": 1,
             "con->pc": 1
           }
         },
         "precision_freshness_primary__vs__legacy_full_temporal_transfer": {
-          "changed_winners": 135,
+          "changed_winners": 133,
           "transitions": {
             "lab->ref": 25,
             "con->ref": 16,
@@ -5469,16 +5470,16 @@
             "lab->snp": 5,
             "lab->other": 4,
             "ld->ref": 4,
-            "lab->pc": 4,
             "snp->con": 3,
             "con->ld": 2,
             "green->con": 2,
             "ld->snp": 2,
+            "lab->pc": 2,
             "ref->con": 1
           }
         },
         "skill_only_stack__vs__equal_provider_stack": {
-          "changed_winners": 22,
+          "changed_winners": 23,
           "transitions": {
             "ld->con": 4,
             "lab->snp": 4,
@@ -5486,8 +5487,8 @@
             "ref->lab": 3,
             "con->lab": 2,
             "snp->lab": 2,
+            "pc->lab": 2,
             "lab->ref": 1,
-            "lab->con": 1,
             "snp->con": 1,
             "lab->pc": 1
           }
@@ -5501,42 +5502,43 @@
             "lab->ref": 8,
             "ref->con": 8,
             "lab->con": 8,
-            "con->ref": 6,
+            "con->ref": 7,
             "con->ld": 4,
             "con->lab": 4,
             "snp->lab": 4,
-            "lab->pc": 3,
             "ld->ref": 2,
             "lab->other": 1,
             "green->lab": 1,
             "ld->lab": 1,
             "other->lab": 1,
             "snp->ld": 1,
-            "snp->con": 1
+            "snp->con": 1,
+            "lab->pc": 1,
+            "pc->lab": 1
           }
         },
         "skill_only_stack__vs__static_yougov24": {
-          "changed_winners": 42,
+          "changed_winners": 48,
           "transitions": {
-            "lab->ref": 10,
+            "lab->ref": 11,
             "snp->lab": 6,
             "lab->con": 5,
             "con->lab": 5,
+            "pc->lab": 5,
             "con->ref": 3,
             "other->lab": 2,
             "ref->con": 2,
             "lab->snp": 2,
+            "lab->pc": 2,
             "ref->lab": 1,
             "con->ld": 1,
             "lab->other": 1,
             "ld->snp": 1,
-            "lab->pc": 1,
-            "pc->lab": 1,
             "con->pc": 1
           }
         },
         "skill_only_stack__vs__legacy_full_temporal_transfer": {
-          "changed_winners": 134,
+          "changed_winners": 131,
           "transitions": {
             "lab->ref": 19,
             "ref->lab": 17,
@@ -5548,77 +5550,77 @@
             "snp->lab": 6,
             "snp->ref": 6,
             "lab->green": 5,
-            "lab->pc": 5,
             "lab->other": 4,
             "ld->ref": 4,
             "snp->con": 4,
             "ref->con": 3,
             "green->con": 2,
             "ld->snp": 2,
+            "lab->pc": 2,
             "green->lab": 1
           }
         },
         "equal_provider_stack__vs__direct_mic26": {
-          "changed_winners": 74,
+          "changed_winners": 75,
           "transitions": {
             "ref->lab": 14,
             "ld->con": 12,
             "lab->ref": 8,
             "ref->con": 8,
-            "lab->con": 7,
-            "con->ref": 6,
+            "lab->con": 8,
+            "con->ref": 7,
             "lab->snp": 5,
             "ld->ref": 2,
             "con->lab": 2,
             "snp->lab": 2,
-            "lab->pc": 2,
             "lab->other": 1,
             "green->lab": 1,
             "con->ld": 1,
             "ld->lab": 1,
             "other->lab": 1,
-            "snp->ld": 1
+            "snp->ld": 1,
+            "lab->pc": 1
           }
         },
         "equal_provider_stack__vs__static_yougov24": {
-          "changed_winners": 64,
+          "changed_winners": 67,
           "transitions": {
-            "lab->ref": 13,
+            "lab->ref": 14,
             "snp->lab": 10,
             "lab->con": 7,
-            "con->lab": 6,
+            "con->lab": 5,
             "con->ld": 5,
             "lab->snp": 4,
+            "pc->lab": 4,
             "con->ref": 3,
             "ld->con": 3,
             "other->lab": 2,
             "ref->con": 2,
             "ref->lab": 2,
-            "pc->lab": 2,
+            "lab->pc": 2,
             "lab->other": 1,
             "ld->snp": 1,
             "con->snp": 1,
-            "lab->pc": 1,
             "con->pc": 1
           }
         },
         "equal_provider_stack__vs__legacy_full_temporal_transfer": {
-          "changed_winners": 130,
+          "changed_winners": 128,
           "transitions": {
             "lab->ref": 21,
             "ref->lab": 17,
-            "con->lab": 13,
             "lab->con": 13,
             "con->ref": 12,
+            "con->lab": 12,
             "ld->con": 12,
             "snp->ref": 6,
             "lab->green": 5,
             "lab->other": 4,
             "ld->ref": 4,
             "snp->lab": 4,
-            "lab->pc": 4,
             "snp->con": 3,
             "lab->snp": 3,
+            "lab->pc": 3,
             "con->ld": 2,
             "ref->con": 2,
             "green->con": 2,
@@ -5627,31 +5629,31 @@
           }
         },
         "direct_mic26__vs__static_yougov24": {
-          "changed_winners": 135,
+          "changed_winners": 139,
           "transitions": {
-            "lab->ref": 26,
+            "lab->ref": 27,
             "con->ld": 17,
             "snp->lab": 15,
             "con->lab": 13,
             "con->ref": 11,
+            "ref->con": 9,
             "ref->lab": 9,
-            "ref->con": 8,
             "lab->con": 8,
             "lab->snp": 6,
+            "pc->lab": 5,
             "ld->con": 4,
-            "pc->lab": 4,
             "other->lab": 3,
+            "lab->pc": 3,
             "ref->ld": 2,
             "lab->other": 2,
             "ld->snp": 2,
-            "lab->pc": 2,
             "lab->green": 1,
             "lab->ld": 1,
             "con->snp": 1
           }
         },
         "direct_mic26__vs__legacy_full_temporal_transfer": {
-          "changed_winners": 142,
+          "changed_winners": 141,
           "transitions": {
             "lab->ref": 28,
             "con->lab": 18,
@@ -5661,19 +5663,18 @@
             "con->ld": 8,
             "ld->con": 8,
             "lab->other": 5,
+            "ref->con": 5,
             "lab->green": 5,
             "snp->lab": 5,
             "snp->ref": 5,
-            "ref->con": 4,
             "ld->ref": 3,
             "snp->con": 3,
-            "lab->pc": 3,
             "ref->ld": 2,
             "green->con": 2,
             "ld->snp": 2,
+            "lab->pc": 2,
             "other->lab": 1,
-            "lab->snp": 1,
-            "pc->lab": 1
+            "lab->snp": 1
           }
         },
         "static_yougov24__vs__legacy_full_temporal_transfer": {
@@ -5681,14 +5682,14 @@
           "transitions": {
             "ref->lab": 22,
             "con->lab": 16,
-            "lab->ref": 16,
             "lab->con": 14,
+            "lab->ref": 14,
             "con->ref": 13,
             "ld->con": 12,
             "lab->snp": 12,
             "snp->lab": 7,
+            "lab->pc": 7,
             "snp->ref": 6,
-            "lab->pc": 6,
             "lab->other": 5,
             "ref->con": 5,
             "lab->green": 5,
@@ -5698,22 +5699,23 @@
             "green->lab": 1,
             "ld->snp": 1,
             "pc->lab": 1,
+            "pc->ref": 1,
             "pc->con": 1
           }
         }
       },
-      "all_scenarios_agree": 423,
+      "all_scenarios_agree": 422,
       "majority_consensus_available": 632,
       "all_scenarios_different": 0,
       "majority_consensus_totals": {
-        "lab": 327,
-        "con": 147,
-        "ref": 46,
-        "ld": 57,
+        "con": 146,
+        "lab": 324,
         "snp": 37,
+        "pc": 11,
+        "ld": 57,
+        "green": 4,
         "other": 7,
-        "pc": 7,
-        "green": 4
+        "ref": 46
       },
       "note": "Consensus is diagnostic only and never selects the live route."
     },
@@ -5728,14 +5730,14 @@
       "other": 0.6599927427398614
     },
     "freshness_adjusted_weights_by_party": {
-      "lab": 0.5079546981103296,
-      "con": 0.5009094643138136,
-      "ref": 0.8130512492073098,
-      "ld": 0.4541032936407724,
-      "green": 0.6529589526825208,
-      "snp": 0.2850257367537989,
-      "pc": 0.71690147720733,
-      "other": 0.7439842274428129
+      "lab": 0.5079485253810877,
+      "con": 0.5009089669856353,
+      "ref": 0.8124938018412109,
+      "ld": 0.4541307597947089,
+      "green": 0.6527694446065091,
+      "snp": 0.28507215404506986,
+      "pc": 0.7167117914801039,
+      "other": 0.7437660767812926
     }
   },
   "promotion_policy": "Never auto-promote. Passing the research gate only nominates the method for review and a fresh external validation."
