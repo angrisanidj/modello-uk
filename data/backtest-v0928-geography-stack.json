@@ -1,7 +1,7 @@
 {
   "version": "uk-v0928-mrp-geography-stack",
   "status": "ok",
-  "generated_at": "2026-12-10T20:52:04.838611+00:00",
+  "generated_at": "2026-12-11T05:46:46.660605+00:00",
   "diagnostic_only": false,
   "shadow_only": true,
   "live_candidate": true,
@@ -623,7 +623,7 @@
         "source": "ONS Open Geography Portal public Hub CSV",
         "year": "2019",
         "url": "https://open-geography-portalx-ons.hub.arcgis.com/api/download/v1/items/552d79e95b30497bb073a9ac79c6a641/csv?layers=0",
-        "resolved_url": "https://stg-arcgisazurecdataprod1.az.arcgis.com/exportfiles-1559-7194/WD19_PCON19_LAD19_UK_LU_2b79d5f36feb42938063932a4d4a3533_-4112990169553552279.csv?sv=2026-06-06&st=2026-12-10T20%3A46%3A34Z&se=2026-12-10T21%3A51%3A34Z&sr=b&sp=r&sig=PEN3%2BQtOnupq77JUltWovTFYfI%2BAi%2BuNgJvfpuBtvvU%3D",
+        "resolved_url": "https://stg-arcgisazurecdataprod1.az.arcgis.com/exportfiles-1559-7194/WD19_PCON19_LAD19_UK_LU_2b79d5f36feb42938063932a4d4a3533_-4112990169553552279.csv?sv=2026-06-06&st=2026-12-11T05%3A41%3A06Z&se=2026-12-11T06%3A46%3A06Z&sr=b&sp=r&sig=lGCOylFZFbHfevQQ6qfonUc8yr4hrzrTP7WPB7cAry4%3D",
         "rows": 9511,
         "fallbacks_tried": 0,
         "transport": "hub_csv"
