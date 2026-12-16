@@ -54,5 +54,11 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: "."
+          name: github-pages-${{ github.run_attempt }}
+      - name: Wait for Pages artifact visibility
+        # The artifact listing used by deploy-pages can lag after upload.
+        run: sleep 60
       - name: Deploy refreshed social cards
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
