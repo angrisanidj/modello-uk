@@ -1,7 +1,7 @@
 {
   "version": "uk-v0928-mrp-geography-stack",
   "status": "ok",
-  "generated_at": "2026-12-16T15:59:39.342405+00:00",
+  "generated_at": "2026-12-17T11:40:51.306890+00:00",
   "diagnostic_only": false,
   "shadow_only": true,
   "live_candidate": true,
@@ -5205,98 +5205,98 @@
     "provider_toplines_used": false,
     "provider_reliability_training_election": "2024",
     "provider_stack_leave_region_out_validation_passed": true,
-    "yougov_anchor_age_years": 2.4531143052703626,
-    "mic26_age_years": 0.5010266940451745,
+    "yougov_anchor_age_years": 2.455852156057495,
+    "mic26_age_years": 0.5037645448323066,
     "current_provider_weights_by_party": {
-      "lab": 0.5078812522811936,
-      "con": 0.500903532059372,
-      "ref": 0.8064903922224103,
-      "ld": 0.4544307320347222,
-      "green": 0.6507154314202191,
-      "snp": 0.2855814244227798,
-      "pc": 0.7146469366492688,
-      "other": 0.7413919156601931
+      "lab": 0.5078751929680984,
+      "con": 0.5009030411962282,
+      "ref": 0.8059560457788426,
+      "ld": 0.45445780780161504,
+      "green": 0.6505314384399337,
+      "snp": 0.2856276020815587,
+      "pc": 0.7144611720428657,
+      "other": 0.7411783740079292
     },
     "components_by_party": {
       "lab": {
         "anchor_measurement_variance": 0.03379214606942445,
         "current_measurement_variance": 0.08733018210308745,
         "drift_variance_per_year": 0.029098168183670732,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 0.10517327869795004,
-        "current_total_variance": 0.10190914111092247,
-        "current_provider_weight": 0.5078812522811936
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 0.10525294514061583,
+        "current_total_variance": 0.10198880755358825,
+        "current_provider_weight": 0.5078751929680984
       },
       "con": {
         "anchor_measurement_variance": 0.03717140056740165,
         "current_measurement_variance": 0.06489617968865045,
         "drift_variance_per_year": 0.01433632052189644,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 0.07234003352460688,
-        "current_total_variance": 0.07207905896450822,
-        "current_provider_weight": 0.500903532059372
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 0.07237928423103233,
+        "current_total_variance": 0.07211830967093368,
+        "current_provider_weight": 0.5009030411962282
       },
       "ref": {
         "anchor_measurement_variance": 0.058100139084117854,
         "current_measurement_variance": 0.08137150636704009,
         "drift_variance_per_year": 0.769983922511564,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 1.9469587142254219,
-        "current_total_variance": 0.4671540055309448,
-        "current_provider_weight": 0.8064903922224103
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 1.9490668153137496,
+        "current_total_variance": 0.46926210661927215,
+        "current_provider_weight": 0.8059560457788426
       },
       "ld": {
         "anchor_measurement_variance": 0.12733571691733833,
         "current_measurement_variance": 0.332527227939262,
         "drift_variance_per_year": 0.07350584506508796,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 0.30765395696749254,
-        "current_total_variance": 0.3693556184852198,
-        "current_provider_weight": 0.4544307320347222
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 0.3078552050032628,
+        "current_total_variance": 0.36955686652099007,
+        "current_provider_weight": 0.45445780780161504
       },
       "green": {
         "anchor_measurement_variance": 0.09927844728008574,
         "current_measurement_variance": 0.2285778060492817,
         "drift_variance_per_year": 0.21488452424006013,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 0.6264147476745933,
-        "current_total_variance": 0.3362406888307492,
-        "current_provider_weight": 0.6507154314202191
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 0.6270030694384264,
+        "current_total_variance": 0.33682901059458237,
+        "current_provider_weight": 0.6505314384399337
       },
       "snp": {
         "anchor_measurement_variance": 0.012214885792703247,
         "current_measurement_variance": 0.04487973572774666,
         "drift_variance_per_year": 0.0025413871743783334,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 0.01844919902540136,
-        "current_total_variance": 0.04615303854201424,
-        "current_provider_weight": 0.2855814244227798
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 0.018456156964277142,
+        "current_total_variance": 0.046159996480890024,
+        "current_provider_weight": 0.2856276020815587
       },
       "pc": {
         "anchor_measurement_variance": 0.22478423573911993,
         "current_measurement_variance": 0.14185014819166283,
         "drift_variance_per_year": 0.10887640239325248,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 0.49187049595637994,
-        "current_total_variance": 0.19640013214228624,
-        "current_provider_weight": 0.7146469366492688
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 0.49216858330037244,
+        "current_total_variance": 0.19669821948627872,
+        "current_provider_weight": 0.7144611720428657
       },
       "other": {
         "anchor_measurement_variance": 1.775428079298443,
         "current_measurement_variance": 0.914644044719191,
         "drift_variance_per_year": 0.8327803657307229,
-        "anchor_age_years": 2.4531143052703626,
-        "current_age_years": 0.5010266940451745,
-        "anchor_total_variance": 3.818333507620764,
-        "current_total_variance": 1.3318892382269865,
-        "current_provider_weight": 0.7413919156601931
+        "anchor_age_years": 2.455852156057495,
+        "current_age_years": 0.5037645448323066,
+        "anchor_total_variance": 3.8206135360005877,
+        "current_total_variance": 1.3341692666068106,
+        "current_provider_weight": 0.7411783740079292
       }
     },
     "formula": "logR=(1-w_current)*logR_anchor+w_current*logR_current; w_current=Var_anchor_total/(Var_anchor_total+Var_current_total)"
@@ -5707,11 +5707,11 @@
       "majority_consensus_totals": {
         "lab": 326,
         "con": 154,
-        "snp": 37,
-        "ld": 57,
         "ref": 32,
-        "pc": 14,
+        "ld": 57,
         "other": 7,
+        "snp": 37,
+        "pc": 14,
         "green": 5
       },
       "note": "Consensus is diagnostic only and never selects the live route."
@@ -5727,14 +5727,14 @@
       "other": 0.6599927427398614
     },
     "freshness_adjusted_weights_by_party": {
-      "lab": 0.5078812522811936,
-      "con": 0.500903532059372,
-      "ref": 0.8064903922224103,
-      "ld": 0.4544307320347222,
-      "green": 0.6507154314202191,
-      "snp": 0.2855814244227798,
-      "pc": 0.7146469366492688,
-      "other": 0.7413919156601931
+      "lab": 0.5078751929680984,
+      "con": 0.5009030411962282,
+      "ref": 0.8059560457788426,
+      "ld": 0.45445780780161504,
+      "green": 0.6505314384399337,
+      "snp": 0.2856276020815587,
+      "pc": 0.7144611720428657,
+      "other": 0.7411783740079292
     }
   },
   "promotion_policy": "Never auto-promote. Passing the research gate only nominates the method for review and a fresh external validation."
