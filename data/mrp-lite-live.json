@@ -1,7 +1,7 @@
 {
   "version": "uk-v0929-precision-weighted-mrp-live",
   "status": "ok",
-  "generated_at": "2026-12-21T05:13:51.953485+00:00",
+  "generated_at": "2026-12-21T12:58:24.207385+00:00",
   "diagnostic_only": false,
   "shadow_only": false,
   "live_candidate": false,
@@ -579,13 +579,13 @@
       "majority_consensus_available": 632,
       "all_scenarios_different": 0,
       "majority_consensus_totals": {
-        "lab": 330,
         "con": 157,
-        "snp": 33,
-        "ld": 57,
+        "lab": 330,
         "other": 8,
-        "pc": 13,
         "ref": 29,
+        "ld": 57,
+        "snp": 33,
+        "pc": 13,
         "green": 5
       },
       "note": "Consensus is diagnostic only and never selects the live route."
@@ -612,26 +612,26 @@
     }
   },
   "target_gb": {
-    "lab": 28.63793543044107,
-    "con": 22.92940879669887,
+    "lab": 28.637935430441065,
+    "con": 22.929408796698866,
     "ref": 21.008528527305153,
-    "ld": 9.840239729613515,
+    "ld": 9.840239729613517,
     "green": 10.04182894584187,
-    "snp": 2.678809040787952,
+    "snp": 2.67880904078795,
     "pc": 1.2273378119974416,
-    "other": 3.63591171731414
+    "other": 3.635911717314139
   },
   "poll_meta": {
     "effective_polls": 26,
     "raw_average": {
       "lab": 27.960750670791473,
       "con": 22.387210277444066,
-      "ref": 20.51175195708381,
-      "ld": 9.607553250087847,
-      "green": 9.80437560226376,
-      "snp": 2.6154647867707825,
-      "pc": 1.198315661876142,
-      "other": 3.549935407730757
+      "ref": 20.511751957083813,
+      "ld": 9.60755325008785,
+      "green": 9.804375602263761,
+      "snp": 2.615464786770781,
+      "pc": 1.1983156618761421,
+      "other": 3.5499354077307568
     }
   },
   "source_meta": {
@@ -19545,7 +19545,7 @@
   "changes_production_model": true,
   "source_candidate_version": "uk-v0928-mrp-geography-stack-live-candidate",
   "production_promotion_version": "v0.9.29",
-  "promoted_at": "2026-12-21T05:13:52.387646+00:00",
+  "promoted_at": "2026-12-21T12:58:24.624959+00:00",
   "holdout_accuracy": 0.9145569620253164,
   "holdout_seat_abs_error": 56,
   "benchmark_label": "2024 development benchmark, pre-election YouGov geography; not a pristine holdout",
