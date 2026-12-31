@@ -1,7 +1,7 @@
 {
   "version": "uk-v0929-production-promotion-audit",
   "status": "passed",
-  "generated_at": "2026-12-31T13:05:45.971420+00:00",
+  "generated_at": "2026-12-31T21:22:10.297083+00:00",
   "promotion_marker": "audited-v0928-precision-stack-to-production",
   "model_freeze": "no-statistical-retuning-during-promotion",
   "production_schema": "precision-weighted-contemporary-mrp-geography-v1",
@@ -25,11 +25,11 @@
     },
     "provider_topline_excluded": true,
     "candidate_seat_count": 632,
-    "internal_target_sum": 100.0,
+    "internal_target_sum": 100.00000000000001,
     "core_2026_changed_winners_vs_primary": {
-      "skill_only_stack": 29,
-      "equal_provider_stack": 19,
-      "direct_mic26": 59
+      "skill_only_stack": 37,
+      "equal_provider_stack": 22,
+      "direct_mic26": 55
     },
     "core_2026_changed_winners_warning_threshold": 75,
     "core_2026_sensitivity_diagnostics_valid": true,
